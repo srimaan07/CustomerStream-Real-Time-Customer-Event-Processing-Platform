@@ -1,0 +1,76 @@
+# CustomerStream – Event-Driven Customer Analytics Platform
+
+CustomerStream is a microservices-based customer management platform built using Spring Boot, Apache Kafka, PostgreSQL, and React.
+
+## Features
+
+* Create and manage customer profiles through a React frontend.
+* Profile Service publishes customer events to Apache Kafka.
+* Notification Service consumes events and simulates email notifications.
+* Analytics Service consumes events and stores analytics data in PostgreSQL.
+* Real-time event-driven communication between services using Kafka.
+* REST APIs for profile management and analytics retrieval.
+* PostgreSQL integration for persistent storage.
+
+## Architecture
+
+React Frontend
+→ Profile Service (Spring Boot)
+→ PostgreSQL
+
+Profile Service
+→ Kafka Topic (customer-events)
+
+Kafka Consumers:
+
+* Notification Service
+* Analytics Service
+
+Analytics Service
+→ PostgreSQL Analytics Database
+→ Analytics REST API
+
+## Tech Stack
+
+### Backend
+
+* Java 17
+* Spring Boot
+* Spring Data JPA
+* Apache Kafka
+* Maven
+
+### Database
+
+* PostgreSQL
+
+### Frontend
+
+* React
+* Vite
+* Axios
+
+### Tools
+
+* Postman
+* Docker (in progress)
+* Git & GitHub
+
+## Key Learnings
+
+* Event-driven architecture
+* Microservices communication
+* Kafka producers and consumers
+* REST API development
+* Database integration using JPA
+* Frontend-backend integration
+* Real-time data processing
+
+## Future Enhancements
+
+* Dashboard analytics cards
+* City-wise customer distribution charts
+* Docker Compose setup
+* Cloud deployment
+* Monitoring and logging
+* CI/CD pipeline
